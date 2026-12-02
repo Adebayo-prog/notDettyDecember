@@ -12,42 +12,42 @@ Odogwu                  12                     5,200
 
 """)
 
-guestNumber = int(input("Enter Number of Guest: "))
+guest_number = int(input("Enter Number of Guest: "))
       
-pizzaType = input("Enter Pizza Type: ")
+pizza_type = input("Enter Pizza Type: ")
 
 
-numberOfSlices = 0
-pricePerBox = 0
+number_of_slices = 0
+price_per_box = 0
 
-if(pizzaType=="sapa size"):
-    numberOfSlices = 4;
-    pricePerBox = 2500;
-
-
-elif(pizzaType.equals("small money")):
-    numberOfSlices = 6;
-    pricePerBox = 2900;
+if(pizza_type=="sapa size"):
+    number_of_slices = 4;
+    price_per_box = 2500;
 
 
-elif(pizzaType.equals("big boys")):
-    numberOfSlices = 8;
-    pricePerBox = 4000;
+elif(pizza_type.equals("small money")):
+    number_of_slices = 6;
+    price_per_box = 2900;
 
 
-elif(pizzaType.equals("odogwu")):
-    numberOfSlices = 12;
-    pricePerBox = 5200;
+elif(pizza_type.equals("big boys")):
+    number_of_slices = 8;
+    price_per_box = 4000;
 
 
-numberOfBoxes = (guestNumber + numberOfSlices - 1) / numberOfSlices
-totalSlices = numberOfBoxes * numberOfSlices
-leftOvers = totalSlices - guestNumber
-totalPrice = numberOfBoxes * pricePerBox
+elif(pizza_type.equals("odogwu")):
+    number_of_slices = 12;
+    price_per_box = 5200;
+
+
+number_of_boxes = (guest_number + number_of_slices - 1) / number_of_slices
+total_slices = numberOfBoxes * number_of_slices
+left_overs = totalSlices - guest_number
+total_price = numberOfBoxes * price_per_box
 
 print("Order DEtails")
-print("NUmber of boxes of pizza to buy is " , numberOfBoxes , "boxes")
-print("Total slices is " , totalSlices)
-print("NUmber of Left over after served is " , leftOvers , "slices")
-print("Price = " , totalPrice)
+print("NUmber of boxes of pizza to buy is " , number_of_boxes , "boxes")
+print("Total slices is " , total_slices)
+print("NUmber of Left over after served is " , left_overs , "slices")
+print("Price = " , total_price)
 

@@ -54,10 +54,10 @@ System.out.println("""
        int leftOvers = totalSlices - numberOfGuest;
        int totalPrice = numberOfBoxes * pricePerBox;
        
-       System.out.println("Order DEtails");
-       System.out.println("NUmber of boxes of pizza to buy is " + numberOfBoxes + "boxes");
+       System.out.println("Order Details");
+       System.out.println("Number of boxes of pizza to buy is " + numberOfBoxes + "boxes");
        System.out.println("Total slices is " + totalSlices);
-       System.out.println("NUmber of Left over after served is " + leftOvers + "slices");
+       System.out.println("Number of Left over after served is " + leftOvers + " " +"slices");
        System.out.println("Price = " + totalPrice);
    }
 }
